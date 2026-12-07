@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#12355b"/>
+      <stop offset="1" stop-color="#0a1f38"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <g fill="#f4f1e8">
+    <!-- fore mast sails -->
+    <path d="M150 150 Q170 160 190 150 L194 196 Q172 206 150 196 Z"/>
+    <path d="M144 204 Q172 218 200 204 L204 258 Q172 272 140 258 Z"/>
+    <path d="M136 266 Q172 282 208 266 L212 326 Q172 342 132 326 Z"/>
+    <!-- main mast sails -->
+    <path d="M232 120 Q256 132 280 120 L284 170 Q256 182 228 170 Z"/>
+    <path d="M222 178 Q256 194 290 178 L294 238 Q256 254 218 238 Z"/>
+    <path d="M214 246 Q256 264 298 246 L302 314 Q256 332 210 314 Z"/>
+    <!-- mizzen mast sails -->
+    <path d="M318 152 Q338 162 358 152 L362 198 Q340 208 318 198 Z"/>
+    <path d="M312 206 Q340 220 368 206 L372 260 Q340 274 308 260 Z"/>
+    <path d="M304 268 Q340 284 376 268 L380 326 Q340 342 300 326 Z"/>
+    <!-- jib -->
+    <path d="M128 168 L128 320 L82 320 Z"/>
+    <!-- hull -->
+    <path d="M70 344 L428 344 Q412 384 372 392 L132 392 Q92 384 70 344 Z"/>
+  </g>
+  <g fill="none" stroke="#5fb3c9" stroke-width="10" stroke-linecap="round">
+    <path d="M64 420 Q112 404 160 420 T256 420 T352 420 T448 420"/>
+  </g>
+</svg>
